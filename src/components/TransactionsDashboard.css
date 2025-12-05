@@ -1,0 +1,400 @@
+/* Transactions Dashboard Styles */
+.transactions-dashboard {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 20px;
+}
+
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transactions-header h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #2c3e50;
+}
+
+.transaction-stats {
+  display: flex;
+  gap: 15px;
+}
+
+.stat {
+  font-size: 0.9rem;
+  color: #7f8c8d;
+}
+
+.stat strong {
+  color: #2c3e50;
+}
+
+/* Transaction tabs */
+.transaction-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.tab-button {
+  background-color: #f5f5f5;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.tab-button:hover {
+  background-color: #e5e5e5;
+}
+
+.tab-button.active {
+  background-color: #3498db;
+  color: white;
+}
+
+.transactions-content {
+  min-height: 300px;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.transactions-table th {
+  background-color: #f8f9fa;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.uuid-cell {
+  position: relative;
+}
+
+.uuid-truncated {
+  cursor: pointer;
+  color: #3498db;
+}
+
+/* Transaction status colors */
+.status-completed {
+  color: #2ecc71;
+}
+
+.status-continue {
+  color: #3498db;
+}
+
+.status-abort {
+  color: #e74c3c;
+}
+
+.status-stop {
+  color: #f39c12;
+}
+
+/* Styles for the transaction action buttons */
+.transaction-action-button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.transaction-action-button.details {
+  background-color: #3498db;
+  color: white;
+}
+
+.transaction-action-button.details:hover {
+  background-color: #2980b9;
+}
+
+.empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  text-align: center;
+  color: #7f8c8d;
+  font-style: italic;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #3498db;
+}
+
+.error-message {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: #e74c3c;
+  text-align: center;
+}
+
+.retry-button {
+  margin-top: 10px;
+  padding: 5px 15px;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.retry-button:hover {
+  background-color: #2980b9;
+}
+
+/* Development controls */
+.dev-controls {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border: 1px dashed #ccc;
+  border-radius: 4px;
+}
+
+.dev-controls h3 {
+  margin-top: 0;
+  font-size: 1rem;
+  color: #7f8c8d;
+}
+
+.dev-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.dev-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.dev-button.add-active {
+  background-color: #3498db;
+  color: white;
+}
+
+.dev-button.add-active:hover {
+  background-color: #2980b9;
+}
+
+.dev-button.add-completed {
+  background-color: #2ecc71;
+  color: white;
+}
+
+.dev-button.add-completed:hover {
+  background-color: #27ae60;
+}
+
+.dev-button.add-failed {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.dev-button.add-failed:hover {
+  background-color: #c0392b;
+}
+
+.dev-button.clear {
+  background-color: #7f8c8d;
+  color: white;
+}
+
+.dev-button.clear:hover {
+  background-color: #95a5a6;
+}
+
+/* Transaction details modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-container {
+  background-color: white;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.modal-header h3 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.close-button {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #7f8c8d;
+}
+
+.close-button:hover {
+  color: #e74c3c;
+}
+
+.modal-content {
+  padding: 20px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 15px 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Transaction details modal specific styles */
+.transaction-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detail-group {
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  padding: 15px;
+  background-color: #f9f9f9;
+}
+
+.detail-group h4 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  font-size: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+
+.detail-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.detail-label {
+  flex: 0 0 120px;
+  font-weight: 500;
+  color: #7f8c8d;
+}
+
+.detail-value {
+  flex: 1;
+  color: #2c3e50;
+  word-break: break-all;
+}
+
+.state-machine-json {
+  background-color: #f8f9fa;
+  padding: 15px;
+  border-radius: 4px;
+  overflow: auto;
+  max-height: 300px;
+  font-family: monospace;
+  font-size: 0.9rem;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  color: #2c3e50;
+}
+
+.close-button-secondary {
+  padding: 8px 16px;
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Filter indicator */
+.filter-indicator {
+  display: flex;
+  align-items: center;
+  background-color: #e3f2fd;
+  border: 1px solid #bbdefb;
+  border-radius: 4px;
+  padding: 8px 15px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+.filter-indicator span {
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.clear-filter-button {
+  background-color: transparent;
+  border: 1px solid #bbdefb;
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: #3498db;
+  transition: all 0.2s ease;
+}
+
+.clear-filter-button:hover {
+  background-color: #bbdefb;
+}

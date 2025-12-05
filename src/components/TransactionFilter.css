@@ -1,0 +1,145 @@
+/* Transaction Filter Styles */
+.transaction-filter {
+    margin-bottom: 20px;
+  }
+  
+  .filter-toggle-button {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    color: #2c3e50;
+  }
+  
+  .filter-toggle-button:hover {
+    background-color: #e9ecef;
+  }
+  
+  .filter-panel {
+    background-color: #f8f9fa;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px;
+    margin-top: 10px;
+  }
+  
+  .filter-header {
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #2c3e50;
+    font-size: 1.1rem;
+  }
+  
+  .filter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .filter-row {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+  
+  .filter-field {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .filter-field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #495057;
+  }
+  
+  .filter-field input,
+  .filter-field select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 0.9rem;
+  }
+  
+  .filter-field input:focus,
+  .filter-field select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+  }
+  
+  .date-filters .filter-field {
+    flex: 1;
+  }
+  
+  .date-range {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .date-range input {
+    flex: 1;
+  }
+  
+  .date-range span {
+    color: #6c757d;
+    font-size: 0.9rem;
+  }
+  
+  .filter-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #e0e0e0;
+  }
+  
+  .clear-filter,
+  .apply-filter {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .clear-filter {
+    background-color: #f0f0f0;
+    color: #6c757d;
+  }
+  
+  .clear-filter:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .apply-filter {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .apply-filter:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .filter-row {
+      flex-direction: column;
+      gap: 10px;
+    }
+    
+    .filter-field {
+      min-width: 100%;
+    }
+  }

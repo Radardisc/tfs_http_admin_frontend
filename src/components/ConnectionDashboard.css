@@ -1,0 +1,219 @@
+/* ConnectionDashboard.css */
+
+.connection-dashboard {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .dashboard-header {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eaeaea;
+  }
+  
+  .dashboard-header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+  }
+  
+  .dashboard-content {
+    background-color: white;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dashboard-content h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #2c3e50;
+  }
+  
+  /* Loading state */
+  .loading-state {
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .spinner {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: #3498db;
+    animation: spin 1s ease-in-out infinite;
+    margin-bottom: 15px;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  /* New connection form */
+  .new-connection p {
+    margin-bottom: 20px;
+    color: #555;
+  }
+  
+  .join-form {
+    margin-top: 30px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+  
+  .submit-button, .retry-button, .primary-button {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+  }
+  
+  .submit-button:hover, .retry-button:hover, .primary-button:hover {
+    background-color: #2980b9;
+  }
+  
+  .error-message {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+  
+  /* Status cards */
+  .status-card {
+    display: flex;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .status-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 20px;
+    flex-shrink: 0;
+    position: relative;
+  }
+  
+  .status-icon::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 24px;
+    color: white;
+  }
+  
+  .status-icon.pending {
+    background-color: #f59e0b;
+  }
+  
+  .status-icon.pending::before {
+    content: '⏳';
+  }
+  
+  .status-icon.rejected {
+    background-color: #ef4444;
+  }
+  
+  .status-icon.rejected::before {
+    content: '✕';
+  }
+  
+  .status-icon.connected {
+    background-color: #10b981;
+  }
+  
+  .status-icon.connected::before {
+    content: '✓';
+  }
+  
+  .status-details {
+    flex: 1;
+  }
+  
+  .status-details p {
+    margin-top: 0;
+    margin-bottom: 10px;
+  }
+  
+  .status-message {
+    margin-top: 20px;
+    font-style: italic;
+    color: #6b7280;
+  }
+  
+  /* Node details */
+  .node-details, .rejection-details {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 4px;
+    border: 1px solid #e5e7eb;
+  }
+  
+  /* Dashboard navigation */
+  .dashboard-navigation {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eaeaea;
+  }
+  
+  .dashboard-actions {
+    margin-top: 15px;
+  }
+  
+  /* Error state */
+  .error-state {
+    text-align: center;
+    padding: 20px;
+  }
+  
+  /* Connected state */
+  .connected-state .dashboard-navigation h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    color: #2c3e50;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .status-card {
+      flex-direction: column;
+    }
+    
+    .status-icon {
+      margin-right: 0;
+      margin-bottom: 15px;
+    }
+  }

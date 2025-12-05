@@ -1,0 +1,8 @@
+{
+  "nodes": [
+    {
+      "name": "my_cluster_node",
+      "ui_config_url": "http://localhost:8081/static/public/ui_config.json"
+    }
+  ]
+}

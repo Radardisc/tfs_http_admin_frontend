@@ -1,0 +1,704 @@
+/* Node Dashboard Styles */
+.node-dashboard {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+}
+  /* Process Request Modal */
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .modal-container {
+    background-color: white;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .modal-header h3 {
+    margin: 0;
+    color: #2c3e50;
+  }
+  
+  .close-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #7f8c8d;
+  }
+  
+  .close-button:hover {
+    color: #e74c3c;
+  }
+  
+  .modal-content {
+    padding: 20px;
+    flex-grow: 1;
+    overflow-y: auto;
+  }
+  
+  .modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 15px 20px;
+    border-top: 1px solid #e0e0e0;
+  }
+  
+  .modal-loading,
+  .modal-error {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 200px;
+    text-align: center;
+  }
+  
+  .modal-error {
+    color: #e74c3c;
+  }
+  
+  /* Candidate details styling */
+  .candidate-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .detail-group {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 15px;
+    background-color: #f9f9f9;
+  }
+  
+  .detail-group h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #2c3e50;
+    font-size: 1rem;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+  }
+  
+  .detail-row {
+    display: flex;
+    margin-bottom: 8px;
+  }
+  
+  .detail-label {
+    flex: 0 0 120px;
+    font-weight: 500;
+    color: #7f8c8d;
+  }
+  
+  .detail-value {
+    flex: 1;
+    color: #2c3e50;
+    word-break: break-all;
+  }
+  
+  /* Comment section */
+  .comment-section {
+    margin-top: 10px;
+  }
+  
+  .comment-section label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #2c3e50;
+  }
+  
+  .comment-section textarea {
+    width: 100%;
+    height: 100px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 0.9rem;
+  }
+  
+  .comment-section textarea.error {
+    border-color: #e74c3c;
+  }
+  
+  .field-error {
+    color: #e74c3c;
+    font-size: 0.85rem;
+    margin-top: 5px;
+  }
+  
+  /* Modal buttons */
+  .cancel-button,
+  .reject-button,
+  .approve-button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .cancel-button {
+    background-color: #f0f0f0;
+    color: #7f8c8d;
+  }
+  
+  .cancel-button:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .reject-button {
+    background-color: #e74c3c;
+    color: white;
+  }
+  
+  .reject-button:hover {
+    background-color: #c0392b;
+  }
+  
+  .approve-button {
+    background-color: #2ecc71;
+    color: white;
+  }
+  
+  .approve-button:hover {
+    background-color: #27ae60;
+  }
+  
+  .cancel-button:disabled,
+  .reject-button:disabled,
+  .approve-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  
+  /* Process Request Button */
+  .node-action-button.process {
+    background-color: #f39c12;
+    color: white;
+  }
+  
+  .node-action-button.process:hover {
+    background-color: #d35400;
+  }
+  
+  .node-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+  }
+  
+  .tab-button {
+    background-color: #f5f5f5;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .tab-button:hover {
+    background-color: #e5e5e5;
+  }
+  
+  .tab-button.active {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .node-content {
+    min-height: 300px;
+  }
+  
+  .nodes-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .nodes-table th,
+  .nodes-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .nodes-table th {
+    background-color: #f8f9fa;
+    font-weight: 500;
+    color: #2c3e50;
+  }
+  
+  .uuid-cell {
+    position: relative;
+  }
+  
+  .uuid-truncated {
+    cursor: pointer;
+    color: #3498db;
+  }
+  
+  .uuid-tooltip {
+    display: none;
+    position: absolute;
+    background-color: #34495e;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    top: -30px;
+    left: 0;
+    white-space: nowrap;
+    z-index: 10;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  
+  .uuid-cell:hover .uuid-tooltip {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+  }
+  
+  .actions-cell {
+    white-space: nowrap;
+  }
+  
+  .node-action-button {
+    margin-right: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .node-action-button:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .node-action-button.details {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .node-action-button.details:hover {
+    background-color: #2980b9;
+  }
+  
+  .node-action-button.approve {
+    background-color: #2ecc71;
+    color: white;
+  }
+  
+  .node-action-button.approve:hover {
+    background-color: #27ae60;
+  }
+  
+  .node-action-button.reject {
+    background-color: #e74c3c;
+    color: white;
+  }
+  
+  .node-action-button.reject:hover {
+    background-color: #c0392b;
+  }
+  
+  .empty-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    text-align: center;
+    color: #7f8c8d;
+    font-style: italic;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+  }
+  
+  .loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #3498db;
+  }
+  
+  .error-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #e74c3c;
+    text-align: center;
+  }
+  
+  .retry-button {
+    margin-top: 10px;
+    padding: 5px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .retry-button:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Development controls */
+  .dev-controls {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+  }
+  
+  .dev-controls h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #7f8c8d;
+  }
+  
+  .dev-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .dev-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+  }
+  
+  .dev-button.add-active {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .dev-button.add-active:hover {
+    background-color: #2980b9;
+  }
+  
+  .dev-button.add-candidate {
+    background-color: #f39c12;
+    color: white;
+  }
+  
+  .dev-button.add-candidate:hover {
+    background-color: #d35400;
+  }
+  
+  .dev-button.clear {
+    background-color: #7f8c8d;
+    color: white;
+  }
+  
+  .dev-button.clear:hover {
+    background-color: #95a5a6;
+  } .uuid-tooltip {
+    display: block;
+  }
+  
+  .actions-cell {
+    white-space: nowrap;
+  }
+  
+  .node-action-button {
+    margin-right: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  
+  .node-action-button:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .node-action-button.details {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .node-action-button.details:hover {
+    background-color: #2980b9;
+  }
+  
+  .node-action-button.approve {
+    background-color: #2ecc71;
+    color: white;
+  }
+  
+  .node-action-button.approve:hover {
+    background-color: #27ae60;
+  }
+  
+  .node-action-button.reject {
+    background-color: #e74c3c;
+    color: white;
+  }
+  
+  .node-action-button.reject:hover {
+    background-color: #c0392b;
+  }
+  
+  .empty-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    text-align: center;
+    color: #7f8c8d;
+    font-style: italic;
+    background-color: #f8f9fa;
+    border-radius: 4px;
+  }
+  
+  .loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #3498db;
+  }
+  
+  .error-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #e74c3c;
+    text-align: center;
+  }
+  
+  .retry-button {
+    margin-top: 10px;
+    padding: 5px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .retry-button:hover {
+    background-color: #2980b9;
+  }
+  
+  /* Development controls */
+  .dev-controls {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+  }
+  
+  .dev-controls h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #7f8c8d;
+  }
+  
+  .dev-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .dev-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+  }
+  
+  .dev-button.add-active {
+    background-color: #3498db;
+    color: white;
+  }
+  
+  .dev-button.add-active:hover {
+    background-color: #2980b9;
+  }
+  
+  .dev-button.add-candidate {
+    background-color: #f39c12;
+    color: white;
+  }
+  
+  .dev-button.add-candidate:hover {
+    background-color: #d35400;
+  }
+  
+  .dev-button.clear {
+    background-color: #7f8c8d;
+    color: white;
+  }
+  
+  .dev-button.clear:hover {
+    background-color: #95a5a6;
+  } .uuid-tooltip {
+    display: block;
+  }
+  
+  .node-action-button {
+    margin-right: 5px;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #f0f0f0;
+    cursor: pointer;
+  }
+  
+  .node-action-button:hover {
+    background-color: #e0e0e0;
+  }
+  
+  .node-action-button.approve {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .node-action-button.approve:hover {
+    background-color: #43a047;
+  }
+  
+  .node-action-button.reject {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  .node-action-button.reject:hover {
+    background-color: #e53935;
+  }
+  
+  .empty-state {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    text-align: center;
+    color: #888;
+    font-style: italic;
+  }
+  
+  .loading-spinner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #4a90e2;
+  }
+  
+  .error-message {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    color: #f44336;
+    text-align: center;
+  }
+  
+  .retry-button {
+    margin-top: 10px;
+    padding: 5px 15px;
+    background-color: #f0f0f0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .retry-button:hover {
+    background-color: #e0e0e0;
+  }
+  
+  /* Development controls */
+  .dev-controls {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border: 1px dashed #ccc;
+    border-radius: 4px;
+  }
+  
+  .dev-controls h3 {
+    margin-top: 0;
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  .dev-buttons {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .dev-button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+  }
+  
+  .dev-button.add-active {
+    background-color: #4a90e2;
+    color: white;
+  }
+  
+  .dev-button.add-candidate {
+    background-color: #f5a623;
+    color: white;
+  }
+  
+  .dev-button.clear {
+    background-color: #9e9e9e;
+    color: white;
+  }
